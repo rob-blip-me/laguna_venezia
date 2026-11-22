@@ -731,6 +731,8 @@ const pointsOfInterest=[
  {name:"Cason Montiron",lat:45.553807,lon:12.509655,description:"Casone abbandonato Laguna Nord"},
  {name:"Casone Millecampi",lat:45.2964,lon:12.19017,description:"Casone Laguna Sud"},
  {name:"Isola Falconera",lat:45.488687,lon:12.543266,description:"Isola delle Litoranee AVT"},
+ {name:"Coveio in Palude Maggiore",lat:45.534617,lon:12.492540,description:"Pozzetto e coveio in Palude Maggiore"},
+ {name:"Ingresso in Palude Maggiore",lat:45.514767,lon:12.522577,description:"Ingresso del canale verso la Palude Maggiore"},
  {name:"L'Isola che non c'\u00e8",lat:45.517806, lon:12.439361,description:"Casone costruito sopra ad una barca"}, 
  {name:"Isola Buel del Lovo",lat:45.492505, lon:12.376452,description:"Isola Laguna Nord"},
  {name:"Casone Valle Zappa",lat:45.328697,lon:12.187758,description:"Caratteristico Casone Laguna Sud"},
@@ -743,7 +745,8 @@ const pointsOfInterest=[
  {name:"Spiaggia della Boschettona",lat:45.258511, lon:12.189722,description:"Nota località naturale e luogo famoso per il kitesurf"},
 {name:"Agr. La Barena",lat:45.503324, lon:12.538764,description:"Approdo dell'agriturismo La Barena"},
 {name:"Agr. Le Saline",lat:45.491910, lon:12.480185,description:"Approdo dell'agriturismo Le Saline"},
-{name:"Agr. La Valli",lat:45.332188, lon:12.318347,description:"Approdo dell'agriturismo Le Valli"}
+{name:"Agr. La Valli",lat:45.332188, lon:12.318347,description:"Approdo dell'agriturismo Le Valli"},
+{name:"Trattoria da Scarso",lat:45.373107, lon:12.337583,description:"Approdo per la Trattoria da Scarso a Malamocco"}
 ];
 
 const poiLayer=L.layerGroup().addTo(map);
