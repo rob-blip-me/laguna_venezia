@@ -826,6 +826,15 @@ function selectPOI(value){
 let isAttivo = false;
 const btn = document.getElementById('gpsButton');
 const speedDisplay = document.getElementById('speedDisplay');
+let speedTimer = null;
+
+function resetSpeedTimer() {
+    clearTimeout(speedTimer);
+
+    speedTimer = setTimeout(() => {
+        updateSpeed(0);
+    }, 4000);
+}
 console.log("speedDisplay:", speedDisplay);
 
 function updateSpeed(speed) {
@@ -934,6 +943,7 @@ function locateActivate(){
 			
 		    // Aggiorna la velocità GPS
 		    updateSpeed(p.coords.speed);
+			resetSpeedTimer();
 
             const a = p.coords.accuracy || 0;
 
