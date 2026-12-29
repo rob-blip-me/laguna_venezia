@@ -826,9 +826,7 @@ function selectPOI(value){
 let isAttivo = false;
 const btn = document.getElementById('gpsButton');
 const speedDisplay = document.getElementById('speedDisplay');
-if (!speedDisplay) {
-    console.error("Elemento speedDisplay non trovato");
-}
+console.log("speedDisplay:", speedDisplay);
 
 function updateSpeed(speed) {
 
