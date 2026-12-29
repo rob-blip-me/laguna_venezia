@@ -257,7 +257,16 @@ button{padding:7px 10px;border:0;border-radius:7px;background:rgba(255,255,255,1
     -1px  1px 2px #173b4a,
      1px  1px 2px #173b4a;*/
     
-</style>
+	.speed-display {
+	    font-family: Arial, sans-serif;
+	    font-size: 13px;
+	    font-weight: 600;
+	    color: #333;
+	    white-space: nowrap;
+	    background: rgba(240, 240, 240, 0.9);
+	    padding: 6px 8px;
+	    border-radius: 6px;
+	}</style>
 </head>
 <body>
 
@@ -272,6 +281,8 @@ button{padding:7px 10px;border:0;border-radius:7px;background:rgba(255,255,255,1
         <button class="second-btn" onclick="locate()" title="Centra GPS">
             📍
         </button>
+		<!-- Indicazione della velocità -->
+		<span id="speedDisplay">—.- km/h · —.- kn</span>
     </div>
 <!--
     <div id="GPS">
