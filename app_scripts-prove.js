@@ -829,7 +829,11 @@ const speedDisplay = document.getElementById('speedDisplay');
 
 function updateSpeed(speed) {
 
-    if (speed === null || !Number.isFinite(speed) || speed < 0) {
+    if (!speedDisplay) return;
+
+    if (speed === null || speed === undefined ||
+        !Number.isFinite(speed) || speed < 0) {
+
         speedDisplay.textContent = "—.- km/h · —.- kn";
         return;
     }
