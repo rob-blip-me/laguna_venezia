@@ -881,7 +881,6 @@ function stopLocate(){
     }
 
     followUser = false;
-	clearTimeout(speedTimer);
 	updateSpeed(null);
 	
 }
